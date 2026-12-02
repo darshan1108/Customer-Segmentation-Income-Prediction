@@ -1,0 +1,21 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+
+# Saved models and artifacts
+artifacts/
+*.pkl
+*.joblib
+
+# Generated datasets
+data/
